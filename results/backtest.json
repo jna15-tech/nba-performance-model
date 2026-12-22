@@ -1,0 +1,115 @@
+{
+  "predictions": 13070,
+  "games": 272,
+  "all": {
+    "n": 13070,
+    "brier_model": 0.2347143893292137,
+    "brier_hit_rate_baseline": 0.2363569842711451,
+    "brier_coin_flip": 0.25,
+    "logloss_model": 0.6623037700421393,
+    "logloss_hit_rate_baseline": 0.6645129770241968,
+    "brier_diff_model_minus_baseline_95ci": [
+      -0.003592785817058035,
+      0.0003209855181169466
+    ]
+  },
+  "player": {
+    "n": 12540,
+    "brier_model": 0.23458486786639296,
+    "brier_hit_rate_baseline": 0.23582685197221714,
+    "brier_coin_flip": 0.25,
+    "logloss_model": 0.6620455460095747,
+    "logloss_hit_rate_baseline": 0.6633969991587746,
+    "brier_diff_model_minus_baseline_95ci": [
+      -0.00327233308133812,
+      0.0007623334087149144
+    ]
+  },
+  "team": {
+    "n": 530,
+    "brier_model": 0.23777891601557655,
+    "brier_hit_rate_baseline": 0.24890011451370375,
+    "brier_coin_flip": 0.25,
+    "logloss_model": 0.6684134480956474,
+    "logloss_hit_rate_baseline": 0.6909174344438058,
+    "brier_diff_model_minus_baseline_95ci": [
+      -0.016514828946972832,
+      -0.005167142409557911
+    ]
+  },
+  "calibration": [
+    {
+      "bin": "(0.0, 0.3]",
+      "n": 1930.0,
+      "predicted": 0.223,
+      "actual": 0.284
+    },
+    {
+      "bin": "(0.3, 0.4]",
+      "n": 2647.0,
+      "predicted": 0.354,
+      "actual": 0.336
+    },
+    {
+      "bin": "(0.4, 0.5]",
+      "n": 3726.0,
+      "predicted": 0.451,
+      "actual": 0.423
+    },
+    {
+      "bin": "(0.5, 0.6]",
+      "n": 3234.0,
+      "predicted": 0.546,
+      "actual": 0.483
+    },
+    {
+      "bin": "(0.6, 0.7]",
+      "n": 1246.0,
+      "predicted": 0.637,
+      "actual": 0.558
+    },
+    {
+      "bin": "(0.7, 1.0]",
+      "n": 140.0,
+      "predicted": 0.724,
+      "actual": 0.65
+    }
+  ],
+  "by_stat": [
+    {
+      "entity": "player",
+      "stat": "assists",
+      "n": 3135.0,
+      "brier_model": 0.2392,
+      "brier_baseline": 0.2394
+    },
+    {
+      "entity": "player",
+      "stat": "points",
+      "n": 3135.0,
+      "brier_model": 0.2466,
+      "brier_baseline": 0.2502
+    },
+    {
+      "entity": "player",
+      "stat": "rebounds",
+      "n": 3135.0,
+      "brier_model": 0.2338,
+      "brier_baseline": 0.2384
+    },
+    {
+      "entity": "player",
+      "stat": "threes",
+      "n": 3135.0,
+      "brier_model": 0.2188,
+      "brier_baseline": 0.2153
+    },
+    {
+      "entity": "team",
+      "stat": "points",
+      "n": 530.0,
+      "brier_model": 0.2378,
+      "brier_baseline": 0.2489
+    }
+  ]
+}
